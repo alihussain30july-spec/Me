@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ClipFast</string>
+    <string name="tagline">Zero watermarks. 100% on-device.</string>
+    <string name="import_title">Turn Long Video Into Viral Clips</string>
+    <string name="import_subtitle">Auto-detect highlights, smart reframe to 9:16, add animated captions &amp; export in crisp 1080×1920 MP4.</string>
+    <string name="pick_video_cta">Pick Video File</string>
+    <string name="paste_url_label">Or paste direct video URL</string>
+    <string name="paste_url_hint">https://example.com/video.mp4</string>
+    <string name="analyze_url_cta">Download &amp; Analyze</string>
+    <string name="nav_import">Import</string>
+    <string name="nav_clips">Clips</string>
+    <string name="nav_edit">Editor</string>
+    <string name="nav_export">Export</string>
+    <string name="nav_settings">AI &amp; Tools</string>
+    <string name="free_badge">FREE • NO WATERMARK</string>
+</resources>

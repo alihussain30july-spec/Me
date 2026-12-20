@@ -1,0 +1,6 @@
+{
+  "name": "ClipFast",
+  "description": "On-device vertical video clipper that turns long videos into viral 9:16 Shorts, Reels, and TikToks with zero watermarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
